@@ -84,8 +84,7 @@ def zone_to_region(zone: str) -> str:
   Returns:
      The region name.
   """
-  zone_terms = zone.split('-')
-  return zone_terms[0] + '-' + zone_terms[1]
+  return zone
 
 
 @dataclass
